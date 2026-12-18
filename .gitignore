@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+*.bak
+*.backup*
+*.before_*
+*.safe_backup*
+
+# Spark
+spark/checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
